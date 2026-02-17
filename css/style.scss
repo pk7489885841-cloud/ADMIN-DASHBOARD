@@ -1,0 +1,570 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Rubik"
+}
+
+$white: #fff;
+$black: #6c757d;
+
+
+@mixin widfloat {
+    width: 100%;
+    float: left;
+}
+
+
+::-webkit-scrollbar {
+
+    width: 6px;
+
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #c8cccfbd;
+    border-radius: 0px;
+}
+
+
+.nightmode {
+    background-color: #1e1f27 !important;
+
+    .left-menu {
+        background-color: #1e1f27 !important;
+
+        ul {
+
+            a {
+                &:hover {
+
+                    color: #fff !important;
+                }
+
+            }
+
+
+        }
+
+
+    }
+
+    .right-dash {
+
+        img {
+            display: none;
+
+            &.night {
+                display: block !important;
+            }
+
+        }
+
+    }
+
+
+}
+
+
+
+.header {
+    @include widfloat;
+    background-color: #348cd4;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    .container {
+
+        padding: 0 15px;
+        margin: auto;
+        width: 100%;
+
+
+        .header-inner {
+
+            @include widfloat;
+            display: flex;
+            align-items: center;
+
+
+            .header-part1 {
+                width: 50%;
+                display: flex;
+                align-items: center;
+                gap: 13px;
+                height: 70px;
+
+                .logo {
+                    padding: 0 20px;
+
+                    img {
+                        max-width: 132px;
+
+
+                    }
+
+                }
+
+
+                .sidebar {
+                    color: #ffffffe6;
+                    font-size: 26px;
+                    margin: 0 15px;
+                    transition: 0.4s;
+                    cursor: pointer;
+
+                    &:hover {
+                        color: $white;
+                    }
+                }
+
+                .searchbar {
+                    background: #ffffff1a;
+                    padding: 10px;
+                    border-radius: 30px;
+
+                    i {
+                        font-size: 15px;
+                        padding: 0 5px 0 8px;
+                        color: $white;
+                    }
+
+
+                    input {
+                        outline: none;
+                        border-radius: 30px;
+                        padding: 5px;
+                        border: none;
+                        background: none;
+
+                        &::placeholder {
+                            color: $white;
+                        }
+
+                    }
+
+
+
+                }
+
+
+            }
+
+
+
+
+            .header-part2 {
+                height: 70px;
+                align-items: center;
+                width: 50%;
+                display: flex;
+                gap: 13px;
+                justify-content: end;
+
+                .menu {
+                    width: 100%;
+                    display: flex;
+                    gap: 15px;
+                    justify-content: end;
+                    align-items: center;
+                    height: 100%;
+                    list-style: none;
+
+                    li {
+                        display: flex;
+                        height: 100%;
+                        align-items: center;
+
+                        padding: 0 5px;
+
+                        a {
+                            text-decoration: none;
+                            display: inline-block;
+                            font-size: 20px;
+                            color: $white;
+
+                            .bi-bell {
+
+                                display: inline-block;
+                                animation-name: rotate;
+                                animation-duration: 2s;
+                                animation-timing-function: ease-in-out;
+                                animation-iteration-count: infinite;
+
+
+
+                                @keyframes rotate {
+
+                                    0% {
+                                        transform: rotate(0deg);
+                                    }
+
+                                    10% {
+                                        transform: rotate(15deg);
+                                    }
+
+                                    20% {
+                                        transform: rotate(-15deg);
+                                    }
+
+                                    30% {
+                                        transform: rotate(10deg);
+                                    }
+
+                                    40% {
+                                        transform: rotate(-10deg);
+                                    }
+
+                                    50% {
+                                        transform: rotate(0deg);
+                                    }
+
+
+                                }
+
+
+                            }
+
+
+
+
+
+
+                            img {
+                                max-width: 18px;
+                                height: 18px;
+                                border-radius: 4px;
+                                margin-top: 5px;
+                            }
+
+
+                            &.profil {
+                                display: flex !important;
+                                align-items: center;
+                                gap: 10px;
+
+                                img {
+                                    max-width: 32px;
+                                    height: 32px;
+                                    border-radius: 50%;
+                                }
+
+                                span {
+                                    font-size: 14px;
+                                    display: inline-block;
+                                }
+
+                                i {
+                                    font-size: 11px;
+                                }
+
+                            }
+
+
+
+
+                        }
+
+                        &.dis {
+                            background-color: #ffffff1a;
+                            border-left: 1px solid #ffffff26;
+                            border-right: 1px solid #ffffff26;
+                            padding: 0 13px;
+                        }
+
+
+
+                    }
+
+
+
+                }
+
+
+
+
+
+            }
+
+
+
+
+
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    }
+
+
+
+
+
+
+}
+
+
+
+.dashboard {
+
+    @include widfloat;
+
+
+
+    &.fullwidth {
+
+        .left-menu {
+            width: 70px;
+
+
+            &:hover {
+                width: 240px !important;
+
+
+                ul {
+                    li {
+
+
+                        &.title {
+                            display: block;
+                        }
+
+                        a {
+                            padding: 8px 15px !important;
+
+
+                            .jjjj {
+                                display: flex;
+                                align-items: center;
+
+                                span {
+                                    display: block !important;
+
+                                }
+                            }
+
+                            b {
+                                display: block !important;
+
+                            }
+
+
+                        }
+
+
+                    }
+                }
+
+
+            }
+
+
+            ul {
+                li {
+
+                    &.title {
+                        display: none;
+
+                    }
+
+                    a {
+                        padding: 8px !important;
+
+
+                        .jjjj {
+
+
+
+                            span {
+                                display: none !important;
+
+                            }
+                        }
+
+                        b {
+                            display: none !important;
+
+                        }
+
+
+
+                    }
+
+
+
+                }
+
+            }
+
+
+        }
+
+        .right-dash {
+            width: calc(100% - 70px);
+        }
+
+    }
+
+
+
+
+    .left-menu {
+        background-color: #fff;
+
+        width: 240px;
+        float: left;
+        height: 100vh;
+        overflow-y: auto;
+        position: fixed;
+        left: 0;
+        transition: 0.4s;
+        top: 70px;
+
+        .container {
+            width: 100%;
+            margin: auto;
+            padding: 0 10px;
+
+            .menu-inner {
+                @include widfloat;
+
+                ul {
+
+                    padding-top: 10px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 4px;
+
+                    li {
+                        width: 100%;
+                        list-style: none;
+                        white-space: nowrap;
+                        text-overflow: ellipsis;
+
+
+
+                        &.title {
+                            padding: 8px 15px;
+                            color: $black;
+                            text-transform: uppercase;
+                            letter-spacing: 1px;
+                            font-size: 12px;
+                            font-weight: 500;
+                            transition: 0.4s;
+                            width: 100%;
+                            overflow: hidden;
+                        }
+
+
+                        a {
+                            width: 100%;
+                            padding: 8px 15px;
+                            color: $black;
+                            display: flex;
+                            text-decoration: none;
+                            justify-content: space-between;
+                            font-size: 15px;
+                            overflow: hidden;
+                            transition: 0.4s;
+
+                            &:hover {
+                                color: #348cd4;
+                            }
+
+
+                            .jjjj {
+                                display: flex;
+                                align-items: center;
+
+                                i {
+                                    font-size: 18px;
+                                    vertical-align: middle;
+                                }
+
+
+                                span {
+                                    margin-left: 10px;
+                                    transition: 0.9s;
+                                    display: inline-block;
+
+                                }
+
+
+                            }
+
+                            b {
+                                font-size: 12px;
+                                transition: 0.4s;
+                                display: inline-block;
+                            }
+
+                        }
+
+
+
+                    }
+
+
+
+
+                }
+
+
+
+
+            }
+
+
+
+
+
+        }
+
+
+    }
+
+
+    .right-dash {
+        width: calc(100% - 240px);
+        float: right;
+        transition: 0.4s;
+
+        .right-dash-inner {
+            padding-left: 10px;
+            margin-top: 70px;
+            @include widfloat;
+
+            img {
+                max-width: 100%;
+                width: 100%;
+
+                &.night {
+                    display: none;
+                }
+
+            }
+
+
+
+
+        }
+
+
+
+    }
+
+
+}
